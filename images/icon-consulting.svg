@@ -1,0 +1,6 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Consulting icon">
+  <rect width="120" height="120" rx="28" fill="#131d2c" />
+  <rect x="24" y="28" width="72" height="52" rx="8" fill="#ff5f2e" />
+  <path d="M35 43h50M35 55h38" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+  <rect x="45" y="85" width="30" height="8" rx="4" fill="#d71920" />
+</svg>

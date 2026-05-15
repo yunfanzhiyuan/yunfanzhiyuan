@@ -1,0 +1,5 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Security icon">
+  <rect width="120" height="120" rx="28" fill="#131d2c" />
+  <path d="M60 18 91 30v26c0 24-17 38-31 46-14-8-31-22-31-46V30z" fill="#d71920" />
+  <path d="M46 60l9 9 20-20" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>

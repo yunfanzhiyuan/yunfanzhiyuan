@@ -1,0 +1,11 @@
+<svg width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Yunfan Zhiyuan logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d71920" />
+      <stop offset="100%" stop-color="#ff5f2e" />
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="204" height="204" rx="46" fill="#0f1724" stroke="url(#g)" stroke-width="8" />
+  <path d="M58 72h34l28 41 28-41h34l-46 66v30h-32v-30z" fill="url(#g)" />
+  <path d="M58 178h124" stroke="#ffd9c8" stroke-width="10" stroke-linecap="round" />
+</svg>
